@@ -3,3 +3,8 @@ dist/
 __pycache__/
 *.spec
 debug.log
+ghbin/
+dl/
+*.zip
+gh_auth.log
+*.log
